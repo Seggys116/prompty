@@ -1,0 +1,50 @@
+# deps
+node_modules/
+
+# build output
+build/
+dist/
+.svelte-kit/
+*.tsbuildinfo
+
+# tauri
+src-tauri/target/
+src-tauri/gen/
+src-tauri/WixTools/
+
+# release bundles
+*.dmg
+*.deb
+*.rpm
+*.AppImage
+*.msi
+*.app
+
+# rust — binary crates don't commit Cargo.lock, but lib crates do; this is a binary app
+src-tauri/Cargo.lock
+
+# env
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# os
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# editor
+.vscode/settings.json
+.vscode/launch.json
+.idea/
+*.swp
+*.swo
+*.orig
